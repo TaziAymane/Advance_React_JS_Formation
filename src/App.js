@@ -6,7 +6,7 @@ import HelloWorld from "./HelloWorld/HelloWorld";
 function App() {
   return (
     <>
-    <HelloWorld />
+    <HelloWorld name="aymane" />
     </>
   );
 }

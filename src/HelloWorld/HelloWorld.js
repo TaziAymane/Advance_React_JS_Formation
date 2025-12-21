@@ -1,7 +1,9 @@
-export default function HelloWorld(){
+export default function HelloWorld({name}){
+    // console.log(props.name);
+    
     return(
         <div>
-            Hello World
+            Hello { name }
         </div>
     )
 }
