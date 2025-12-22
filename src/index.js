@@ -1,13 +1,16 @@
 import React from 'react';
 import ReactDOM from 'react-dom/client';
 import './index.css';
-import App from './App';
+// import App from './App';
 import reportWebVitals from './reportWebVitals';
+import Fruits from './Fruits/Fruits';
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
+const fruitsArry = ['strawberry' , 'banane' , 'appel'];
 root.render(
   <React.StrictMode>
-    <App />
+    {/* <App /> */}
+    <Fruits fruits= {fruitsArry} />
   </React.StrictMode>
 );
 
