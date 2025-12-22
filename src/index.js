@@ -1,18 +1,16 @@
 import React from 'react';
 import ReactDOM from 'react-dom/client';
 import './index.css';
-
 import reportWebVitals from './reportWebVitals';
-import Event from './Events/Event';
+import Form from './Form/Form';
+
 
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
 
 root.render(
   <React.StrictMode>
-    {/* <App /> */}
-    {/* <Fruits fruits= {fruitsArry} /> */}
-    <Event />
+      <Form />
   </React.StrictMode>
 );
 
